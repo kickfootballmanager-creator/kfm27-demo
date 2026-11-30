@@ -1,0 +1,8 @@
+# Pacchetti Python per gli strumenti fuori da Blender:
+#   pip install -r requirements.txt
+# Gli script in tools/match3d/ che importano bpy, bmesh o mathutils girano
+# dentro Blender 5.2, col suo Python e il suo numpy:
+#   blender -b --factory-startup -P tools/match3d/<script>.py -- [argomenti]
+numpy>=2.0           # tools/match3d/appearance_build.py
+opencv-python>=4.10  # tools/match3d/appearance_build.py
+pillow>=11.0         # debug/riferimenti/strumenti (fuori da git)
